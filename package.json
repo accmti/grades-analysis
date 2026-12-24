@@ -1,0 +1,6 @@
+{
+  "name": "grades-analysis",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test", "start": "node report.js" }
+}
